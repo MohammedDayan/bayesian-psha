@@ -1,0 +1,5 @@
+Zone,b-value (Mean),Est. Design PGA (10% in 50y),Interpretation
+1A,0.56,~0.20g,Highest Hazard: Requires significant seismic building reinforcement.
+1B,0.53,~0.15g,Moderate-High Hazard: Consistent with coastal/inland fault risks.
+2,0.46,~0.12g,Moderate Hazard: Highly influenced by low b-value despite fewer events.
+3,0.56,< 0.05g,Lowest Hazard: Reflects stable background seismicity.

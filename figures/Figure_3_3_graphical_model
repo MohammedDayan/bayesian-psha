@@ -1,0 +1,9 @@
+digraph {
+	mu_b
+	sigma_b
+	b_zone
+	M
+	mu_b -> b_zone
+	sigma_b -> b_zone
+	b_zone -> M
+}
